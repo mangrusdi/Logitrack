@@ -120,22 +120,6 @@ Aplikasi ini memerlukan permission berikut:
 4. **Detail Pengiriman** - Klik pada item untuk melihat detail lengkap
 5. **Track Location** - Sistem akan melacak lokasi Anda secara otomatis
 
-## 🤝 Kontribusi
-
-Kontribusi, issues, dan feature requests sangat diterima!
-
-## 👨‍💻 Developer
-
-Dikembangkan oleh **mangrusdi**
-
-## 📄 Lisensi
-
-Project ini dibuat untuk keperluan pembelajaran dan pengembangan.
-
-## 📞 Kontak
-
-Jika ada pertanyaan atau saran, silakan buat issue di repository ini.
-
 ---
 
 ⭐ Jangan lupa untuk memberikan star jika project ini bermanfaat!
