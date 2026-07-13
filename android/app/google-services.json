@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175861301692",
+    "project_id": "logitrack-app-da6a5",
+    "storage_bucket": "logitrack-app-da6a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175861301692:android:965dd1bc1cf36abfe4abb9",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTZFaoIiDDcPLRFr8E-fQVlL9ERhIqs8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
